@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Now Brief v1.0 (copy )",
+  "description": "A Samsung One UI style daily briefing app with AI-generated weather insights, focus scores, and news updates, featuring a sleek glassmorphic interface and shimmer effects.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
